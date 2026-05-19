@@ -1,0 +1,114 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+nav{ /* navegador */
+    background-color: rgb(61, 123, 128);
+    font-size: 40px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    
+} 
+nav a { /* navegador para colocar cor */
+    text-decoration: none;
+    color: aliceblue;
+}
+
+img{ /* jeito das imagens ficar */
+    width: 150px;
+    border-radius: 60px;
+    margin-top: 30px;
+    
+}
+.começo{ /* primeira introdução */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(231, 250, 247);
+}
+
+.intro{
+     display: flex;
+     margin: 20px;
+     flex-direction: column;
+     align-items: start;
+     font-size: 25px;
+     
+}
+ 
+.foto1{  /* config da foto */
+    display: flex;
+    box-sizing: border-box;
+    align-items: flex-end;
+    flex-direction: column;
+    
+}
+
+#intro2{
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    background-color: rgb(207, 229, 226);
+    padding: 20px;
+}
+
+#projetos{
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    padding-top: 50px;
+    display: flex;
+    background-color: rgb(231, 250, 247);
+  
+}
+h1{
+    background-color: rgb(231, 250, 247);
+}
+
+.meus_pj{
+    background-color: rgb(231, 250, 247);
+}
+
+
+section{
+    text-align: center;
+}
+
+#linguagem{
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    padding: 50px;
+    display: flex;
+    background-color: rgb(180, 218, 213);
+}
+.lin_usa{
+    background-color: rgb(180, 218, 213);
+}
+
+#compet{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(180, 218, 213);
+    font-size: 20px;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.final{
+display: inline-block;
+text-align: center;
+justify-content: center;
+padding: 20px;
+display: flex;
+}
+
+footer{
+    text-align: center;
+    padding-top: 10px;
+    background-color: rgb(231, 250, 247);
+}
